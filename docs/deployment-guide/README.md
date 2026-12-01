@@ -128,3 +128,7 @@ On 2026-11-20 the production stack was built and started from a clean copy of `m
 That run found one defect, fixed in the same pull request as this guide: a first start on a new server failed because the backend, running as a non-root user, could not write to the static files volume. `backend/Dockerfile.prod` now creates that folder with the right owner.
 
 Not checked, because they need the real server or real accounts: Caddy obtaining a certificate, Google Cloud Storage, real email delivery, and the `gcloud` commands. Those steps follow each tool's own documentation and are marked where they appear. The issue this guide belongs to (#83) asks for someone other than the author to redeploy from it; that run on the VM is still to be done.
+
+---
+
+Author: Noland Miller
