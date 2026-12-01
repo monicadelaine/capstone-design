@@ -41,9 +41,9 @@ To raise in person at the next sponsor meeting. First asked 9/22.
 | #83 | Noland | Deployment guide and handoff | Todo |
 | #77 | Margulan | Roles assigned on the server | Todo |
 | #57 | Margulan | Feedback and attachment endpoints by role | Todo; pairs with #72 |
-| #81 | Margulan | Sponsor answers recorded | Closed 11/30 unanswered; team size and the ranking rule were built as settings |
+| #81 | Margulan | Sponsor answers recorded | Closed 11/30; confirmed in person |
 | #84 | Margulan | This record and the plan snapshot | Closed 11/30; record done, plan snapshot never captured |
-| #45 | Margulan | Teammates confirmed on the team Auth0 tenant (carried) | Closed 11/30; only Margulan's login confirmed |
+| #45 | Margulan | Teammates confirmed on the team Auth0 tenant (carried) | Closed 11/30; teammates confirmed in person |
 
 ### Stretch, or remaining backlog at handoff
 
