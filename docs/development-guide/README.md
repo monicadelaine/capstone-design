@@ -298,3 +298,7 @@ Pull `main` -> create a branch -> make one focused change -> test locally -> pus
 ## Known platform issue
 
 On macOS and Linux, `backend/entrypoint.sh` must be executable or the backend container exits with `permission denied`. The dev Compose file bind-mounts `backend/`, which overrides the `chmod` in the Dockerfile. Until the executable bit is committed, run `chmod +x backend/entrypoint.sh` once after cloning. Windows Docker mounts ignore file modes, so this does not occur there.
+
+---
+
+Author: Gaurav Shrivastava
