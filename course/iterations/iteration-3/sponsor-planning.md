@@ -41,9 +41,9 @@ To raise in person at the next sponsor meeting. First asked 9/22.
 | #83 | Noland | Deployment guide and handoff | Todo |
 | #77 | Margulan | Roles assigned on the server | Todo |
 | #57 | Margulan | Feedback and attachment endpoints by role | Todo; pairs with #72 |
-| #81 | Margulan | Sponsor answers recorded | Todo |
-| #84 | Margulan | This record and the plan snapshot | In progress |
-| #45 | Margulan | Teammates confirmed on the team Auth0 tenant (carried) | In Progress |
+| #81 | Margulan | Sponsor answers recorded | Closed 11/30 unanswered; team size and the ranking rule were built as settings |
+| #84 | Margulan | This record and the plan snapshot | Closed 11/30; record done, plan snapshot never captured |
+| #45 | Margulan | Teammates confirmed on the team Auth0 tenant (carried) | Closed 11/30; only Margulan's login confirmed |
 
 ### Stretch, or remaining backlog at handoff
 
@@ -54,4 +54,4 @@ Jayden holds 8 of the committed items. Rebalance at the next stand-up if Gaurav 
 ## Decisions and follow-ups
 
 - Iteration 2's retrospective action was to plan Iteration 3 in its first week. This record was written 2026-11-10, two weeks in. Work started anyway: #50, #54, and PR #90 came from Issues already on the board.
-- Plan snapshot: capture board view "04 - Iteration 3 Plan" as `planning.png` once owners are confirmed.
+- Plan snapshot: not captured. By 11/30 the "04 - Iteration 3 Plan" view showed the results, not the 11/10 plan, so no image was added; the plan is the table above.
