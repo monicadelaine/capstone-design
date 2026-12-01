@@ -612,3 +612,7 @@ Your account does not have permission. Ask the administrator to grant it.
 ### Still stuck?
 
 Contact your instructor. If you are the instructor, contact the development team and include what you were doing, what you expected, and what you saw (a screenshot helps).
+
+---
+
+Author: Jayden White
