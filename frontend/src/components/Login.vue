@@ -120,8 +120,6 @@ watch(
                         </div>
                 </div>
 
-                <a class="demo-video-link" href="/demo/capstone-design-manager-demo.mp4" target="_blank" rel="noopener noreferrer">Watch the 2-minute demo</a>
-
                 <!-- Role Selection Modal -->
                 <div v-if="showSignupModal" class="modal-backdrop" @click="closeSignupModal">
                         <div class="modal-content" @click.stop>
@@ -144,14 +142,6 @@ watch(
 </template>
 
 <style scoped>
-.demo-video-link {
-        color: var(--accent-primary);
-        font-weight: 600;
-        text-decoration: underline;
-        text-underline-offset: 3px;
-}
-.demo-video-link:hover { opacity: 0.85; }
-
 .login-container {
         /* background-image: url(https://rolltide.com/images/2024/12/3/082723_ADMIN_ShelbyQuad_Campus_CLized.jpg); */
         display: flex;
