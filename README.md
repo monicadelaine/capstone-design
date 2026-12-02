@@ -20,6 +20,12 @@ Students and sponsors use the Vue app. The instructor works in the Django admin 
 
 Review: [course/iterations/iteration-3/review.md](course/iterations/iteration-3/review.md). What we would do next: [recommendations](docs/recommendations/README.md).
 
+## Demo video
+
+**[Watch the 1-minute, 52-second application walkthrough](https://ua-capstone-design.duckdns.org/demo/capstone-design-manager-demo.mp4)** (once the updated frontend is deployed).
+
+The video is also included in this repository: [capstone-design-manager-demo.mp4](frontend/public/demo/capstone-design-manager-demo.mp4). It demonstrates sponsor project submission, instructor administration, the assignment workflow, email preview, and the student assignment view.
+
 ## Documentation
 
 Everything is in [docs/](docs/). Start with the page for what you are doing:
