@@ -22,7 +22,7 @@ Review: [course/iterations/iteration-3/review.md](course/iterations/iteration-3/
 
 ## Demo video
 
-**[Watch the 1-minute, 52-second application walkthrough](https://ua-capstone-design.duckdns.org/demo/capstone-design-manager-demo.mp4)** (once the updated frontend is deployed).
+[Watch the 1-minute, 52-second application walkthrough](https://ua-capstone-design.duckdns.org/demo/capstone-design-manager-demo.mp4)
 
 The video is also included in this repository: [capstone-design-manager-demo.mp4](frontend/public/demo/capstone-design-manager-demo.mp4). It demonstrates sponsor project submission, instructor administration, the assignment workflow, email preview, and the student assignment view.
 
