@@ -86,3 +86,7 @@ The backend README has a fuller per-file breakdown under "Unit Tests (Pytest)".
 - CI runs the backend suite on SQLite because no `SQL_ENGINE` is set there, while local runs use Postgres in the container. Both pass today, but Postgres-specific behavior is not checked in CI.
 - No coverage threshold is enforced.
 - Frontend tests cover 9 of the 21 components, plus the router, both stores, and both service modules.
+
+---
+
+Authors: Gaurav Shrivastava, Margulan Baizhakyp

@@ -16,3 +16,7 @@ One file per decision a future developer needs in order to understand the system
 ADR-003 to ADR-006 were written on 2026-11-21 to record decisions made during Iterations 2 and 3; each names the pull requests it was recorded from. Options that were investigated and not chosen are also summarised in [Recommendations](../recommendations/README.md#6-considered-and-decided-against).
 
 Template: [ADR-template.md](ADR-template.md)
+
+---
+
+Authors: Margulan Baizhakyp, Gaurav Shrivastava

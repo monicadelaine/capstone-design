@@ -263,3 +263,7 @@ What the production setup does not do today. Each is a candidate for the [recomm
 | Django's deployment check reports four warnings | `python manage.py check --deploy` flags that secure cookies, HSTS, and the HTTPS redirect are not switched on in `settings.py`. Caddy already redirects HTTP to HTTPS, so the practical gap is the two cookie flags |
 | Brief downtime on every deployment | About half a minute of 502 responses while the backend restarts |
 | One VM, no monitoring | Nobody is told when the site is down. A free uptime monitor pointed at the health address would close this |
+
+---
+
+Author: Gaurav Shrivastava

@@ -219,3 +219,7 @@ Severity is the team's judgment: **High** could expose or corrupt a class's data
 | [Attachment and feedback permissions](attachment-feedback-permissions.md) | Owner-or-admin rules for attachments and feedback |
 | [ADR-002](../decisions/ADR-002-auth.md) | Why Auth0 was kept and how roles are meant to be decided |
 | [v1 reference](../investigations/v1-reference.md) | The state of the application when this team received it |
+
+---
+
+Author: Gaurav Shrivastava

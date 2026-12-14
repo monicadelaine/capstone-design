@@ -16,3 +16,7 @@ What we chose and the one or two reasons that settled it.
 
 ## Consequences
 What becomes easier, what becomes harder, what we now have to do.
+
+---
+
+Author: name of whoever wrote this record

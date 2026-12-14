@@ -185,3 +185,7 @@ When code changes, the page that describes it changes in the same pull request.
 | A decision with lasting consequences | a new ADR in [decisions](../decisions/README.md) |
 | Something you looked into and compared options for | a page in [investigations](../investigations/) |
 | How to deploy or operate it | [deployment guide](../deployment-guide/README.md) |
+
+---
+
+Author: Gaurav Shrivastava

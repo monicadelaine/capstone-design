@@ -284,3 +284,7 @@ Copy this into your pull request description if it helps.
 - [ ] Frontend test sits next to the component
 - [ ] `scripts/test.sh` passes
 - [ ] Docs updated; pull request links the Issue
+
+---
+
+Author: Gaurav Shrivastava

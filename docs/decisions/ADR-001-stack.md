@@ -26,3 +26,7 @@ Option 1. The parts that matter to the sponsor and are missing from v1 (a propos
 - We owe a cleanup pass early: remove the six unrouted Vue components and unrouted email views, pin `backend/requirements.txt`, replace hardcoded year and CORS origins. Tracked in the backlog.
 - Deployment is ours to build. The prior team's cloud configuration lived on an unmerged branch under their personal accounts and is no longer running.
 - The preliminary presentation described a ground-up build. This ADR supersedes that framing; the Iteration 1 presentation states the decision and this reasoning.
+
+---
+
+Author: Margulan Baizhakyp
