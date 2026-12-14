@@ -36,3 +36,7 @@ python -m pytest -q
 Access to all student/sponsor roster fields and server-side assignment of Auth0
 roles remain separate security tasks. Project-specific attachment confidentiality
 may need a stricter read policy if the sponsor requires it.
+
+---
+
+Author: Noland Miller

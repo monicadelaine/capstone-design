@@ -46,3 +46,7 @@ What was implemented, where it differs from the decision above:
 | A `role` field in our user data | Not built. Roles stayed in the token |
 | The client-supplied role hint is removed | The Auth0 Action ignores it; the signup page still sends it. Tracked in #77 |
 | A permission class, and login required on the semester and email endpoints | Done (PRs #55, #99, #108). See the [security assessment](../security/README.md) |
+
+---
+
+Authors: Margulan Baizhakyp, Gaurav Shrivastava

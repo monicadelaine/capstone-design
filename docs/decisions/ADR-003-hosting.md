@@ -26,3 +26,7 @@ Option 1: a single Google Cloud VM running `docker-compose.prod.yml`, with Caddy
 - Backups, the reminder schedule, and updates to the VM are the host's job; the [deployment guide](../deployment-guide/operations.md) gives the commands.
 - Nothing ties the application to Google Cloud except the optional storage bucket ([ADR-005](ADR-005-file-storage.md)), so moving to another host means following [first deployment](../deployment-guide/first-deployment.md) there.
 - The account that owns the VM and the domain has to be handed to the instructor. See the [FAQ](../faq/README.md#who-owns-each-account).
+
+---
+
+Author: Gaurav Shrivastava

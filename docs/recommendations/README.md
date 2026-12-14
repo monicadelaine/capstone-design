@@ -129,3 +129,7 @@ A suggested first two weeks for the next team, assuming the same four people:
 4. The team does section 1 of this page before writing any feature.
 
 The previous team's last three weeks were polish and fixes with no handoff of accounts, and their deployment was gone when we started. The most useful thing the next team can do in its first week is make sure that does not happen twice.
+
+---
+
+Author: Gaurav Shrivastava

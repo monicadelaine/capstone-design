@@ -35,3 +35,7 @@ python -m pytest -q
 - Does not change emails, project assignment, attachment logic, or user-role
   creation in Auth0.
 - PR #118 (2026-11-21) closed one more path on the `/profile/` endpoint: a student token can no longer add itself to the roster. Students are added only by the instructor's roster import.
+
+---
+
+Author: Noland Miller

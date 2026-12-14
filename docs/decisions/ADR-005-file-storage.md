@@ -35,3 +35,7 @@ Files are stored under a random name with the original name kept in the database
 - At two gunicorn workers, a few simultaneous large downloads could tie the site up. Signed URLs (option 2) are the next step if that is ever observed.
 - Replacing MinIO in development with local file storage is a [recommendation](../recommendations/README.md), not yet done.
 - Files are checked by extension and size only. Content checks and virus scanning were considered out of proportion for the allowed types.
+
+---
+
+Author: Gaurav Shrivastava

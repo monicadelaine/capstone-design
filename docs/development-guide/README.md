@@ -301,4 +301,4 @@ On macOS and Linux, `backend/entrypoint.sh` must be executable or the backend co
 
 ---
 
-Author: Gaurav Shrivastava
+Authors: Margulan Baizhakyp, Gaurav Shrivastava

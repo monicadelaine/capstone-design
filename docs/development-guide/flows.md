@@ -320,3 +320,7 @@ Rules worth knowing:
 - Downloads need the bearer token, so the frontend fetches the file as a blob instead of using a plain link.
 - Files are always served as a download, never rendered in the page.
 - In production, files are kept only if `GS_BUCKET_NAME` is set. Otherwise they are written inside the container and lost on a rebuild.
+
+---
+
+Author: Gaurav Shrivastava

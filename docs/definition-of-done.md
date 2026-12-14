@@ -24,3 +24,7 @@ An Issue moves to **Done** on the project board only when every item below is tr
 - Tests pass locally but the CI run on the pull request is red or was never triggered.
 - Behavior changed but the documentation still describes the old behavior.
 - The feature works only with data or configuration that exists on one person's machine.
+
+---
+
+Author: Gaurav Shrivastava

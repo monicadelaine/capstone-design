@@ -30,3 +30,7 @@ The follow-up work listed when this change was made has been done:
 - Role and object-level permissions for attachments, feedback, and user records: [attachment and feedback permissions](attachment-feedback-permissions.md) (PR #108) and [user records](user-records.md) (PR #99).
 - Signing-key caching and rotation handling: [JWKS cache](jwks-cache-debug-panel.md) (PR #105).
 - Media storage, database backup, and restore: [deployment guide](../deployment-guide/operations.md#back-up-the-database).
+
+---
+
+Author: Noland Miller

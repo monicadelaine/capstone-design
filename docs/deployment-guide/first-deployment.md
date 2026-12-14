@@ -239,3 +239,7 @@ Use a strong password and store it in a password manager. More staff accounts ca
 Do not run `python manage.py seed_demo` on the production site. It fills the database with made-up sponsors, students, and projects.
 
 When every row passes, set up the two scheduled jobs in [Operations](operations.md): the database backup and the deadline reminder.
+
+---
+
+Author: Gaurav Shrivastava

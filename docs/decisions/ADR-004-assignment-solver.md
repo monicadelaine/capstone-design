@@ -37,3 +37,7 @@ Where the sponsor's answers were open, the choice became a setting: team size an
 - Teammate requests (#75) would be added as "same project" and "different project" constraints; the solver supports both directly. The work is in the data model and the ranking form.
 - The cost weights (first choice 0, second 1, third 3, unranked 10) are a judgment and live in one place, `backend/project/assignment.py`.
 - The backend image is large, about 840 MB, mostly this library.
+
+---
+
+Author: Gaurav Shrivastava

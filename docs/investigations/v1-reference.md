@@ -219,3 +219,7 @@ Backend `requirements.txt` pins **nothing** (line 1: `# TODO Pick package versio
 - Keep Vue + Django + Postgres, or pick a new stack. If we keep it, we fork and fix; if not, we rebuild against the requirements above.
 - Auth: Auth0 again, UA MySSO, or something simpler. Role assignment must be server-side either way.
 - Hosting: GCP VM again (their credits are gone), or something with a free tier for students.
+
+---
+
+Author: Margulan Baizhakyp

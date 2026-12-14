@@ -14,3 +14,7 @@ These files came with the code this team inherited. They were kept in the reposi
 | `project-documentation.webarchive` | The landing page of their documentation site | [docs/](../../README.md) |
 
 What their application did and did not do, checked against their code, is in the [v1 reference](../v1-reference.md). Their repository: https://github.com/jmburke4/capstone-design-manager
+
+---
+
+Author: Gaurav Shrivastava

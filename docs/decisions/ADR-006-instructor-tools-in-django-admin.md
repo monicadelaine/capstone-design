@@ -23,3 +23,7 @@ Option 1. Each instructor tool is a Django admin action or page: project review 
 - There are two login systems to explain. [Architecture](../development-guide/architecture.md) and the [security assessment](../security/README.md#who-is-who) both describe them.
 - Instructor features are tested through the admin's own views, with no browser automation needed.
 - A Vue dashboard remains possible later: the project review endpoints already exist in the API. It is listed in the [recommendations](../recommendations/README.md) as something to build only if the sponsor asks.
+
+---
+
+Author: Gaurav Shrivastava

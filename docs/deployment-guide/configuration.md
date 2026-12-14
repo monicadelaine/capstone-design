@@ -180,3 +180,7 @@ Not a deployment setting, but the first question after a deployment:
 | `.env.production.db` | Nothing happens by itself. See [Operations: change the database password](operations.md#change-the-database-password) |
 
 A plain `restart` is not enough for `.env.production`: Compose reads the file when it creates the container, not when it restarts it.
+
+---
+
+Author: Gaurav Shrivastava

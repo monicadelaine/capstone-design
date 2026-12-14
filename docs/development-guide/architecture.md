@@ -338,3 +338,7 @@ These are the things a new developer should know are not finished. Each has an I
 - [Adding a feature](adding-a-feature.md): a worked example from model to tests.
 - [Conventions](conventions.md): permissions, scoping, tests.
 - [Data model](data-model.md), [Auth0 setup](auth0-setup.md), [security notes](../security/README.md), [testing](../testing/README.md).
+
+---
+
+Author: Gaurav Shrivastava

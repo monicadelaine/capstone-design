@@ -27,3 +27,7 @@ an external cache backend (for example Redis) in deployment settings.
 A real Auth0 signing-key rotation should be verified in a staging environment.
 An unrecognized key may take up to 30 seconds to become accepted during the
 refresh cooldown. This is a deliberate balance against repeated network requests.
+
+---
+
+Author: Noland Miller

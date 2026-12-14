@@ -174,3 +174,7 @@ Considered and not built: a separate user table with a role column ([ADR-002](..
 ## Scale assumptions
 
 Under 100 users per semester, with one traffic spike when rankings are due. No scaling work has been done or is needed at that size. Correctness comes from database constraints and server-side checks, not from application-level locking.
+
+---
+
+Authors: Gaurav Shrivastava, Margulan Baizhakyp
